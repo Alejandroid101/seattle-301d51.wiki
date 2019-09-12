@@ -1,0 +1,2 @@
+I was unable to solve puzzles #26 and #28 from the CSS garden exercise, I tried hacking my way but nothing I tried worked.
+ I did not understand 1 single website from the 3 ones provided for this lecture.But i googled other stuff and found out that: A regular expression (RegEx) is a special text string for describing a search pattern. You can think of regular expressions as wildcards on steroids. Basically, a regex is a pattern describing a certain amount of text, making them ideally suited for searching, text processing and data validation.
